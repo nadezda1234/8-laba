@@ -1,9 +1,6 @@
 User-agent: *
-Disallow: /admin/
-Disallow: /css/
-Disallow: /js/
-Disallow: /images/
-
-Allow: /
-
-Sitemap: https://nadezda1234.github.io/my-portfolio/sitemap.xml
+Disallow: /my-portfolio/css
+Disallow: /my-portfolio/js
+Disallow: /my-portfolio/images
+Allow: /my-portfolio/
+Sitemap: https://nadezda1234.github.io/web_lab8/sitemap.xml
