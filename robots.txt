@@ -1,6 +1,6 @@
 User-agent: *
-Disallow: /my-portfolio/css
-Disallow: /my-portfolio/js
-Disallow: /my-portfolio/images
-Allow: /my-portfolio/
+Disallow: /8-laba/css
+Disallow: /8-laba/js
+Disallow: /8-laba/images
+Allow: /8-laba/
 Sitemap: https://nadezda1234.github.io/8-laba/sitemap.xml
