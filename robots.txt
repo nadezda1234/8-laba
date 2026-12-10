@@ -3,4 +3,4 @@ Disallow: /my-portfolio/css
 Disallow: /my-portfolio/js
 Disallow: /my-portfolio/images
 Allow: /my-portfolio/
-Sitemap: https://nadezda1234.github.io/web_lab8/sitemap.xml
+Sitemap: https://nadezda1234.github.io/web-lab8/sitemap.xml
